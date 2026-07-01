@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0158/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0158/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說菩薩逝經
+  identifiers:
+    krp: KR6i0158
+    cbeta: T14n0528
+    cbeta_old_id: T14n0528
+    authorityid: CA0002456
+    json_key: T0528
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0528.xml
+    old_id: T14n0528
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0158_000-T.yaml, hash: 'sha256:084117d2c175f6f18836cc5dabb50358a89bdabff13924d69df0c4718f1feb95'}
+  - {seq: 1, filename: KR6i0158_001-T.yaml, hash: 'sha256:fa5eefcf638566b6b2c83314904cd948764314d6d67daa78d13120fb6155b841'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0158_000-T.markers.yaml, hash: 'sha256:9840b310a6c644c3f00adc95422ed35d74307a2c84f0f721096db635a51542e4'}
+  - {seq: 1, role: markers, filename: assets/KR6i0158_001-T.markers.yaml, hash: 'sha256:9013f778f9d2bbacc984cd0bb41e9986c151b94e2f03feda60db9a0acdd0f86f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0158_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1556
+  label: 佛說菩薩逝經
+  type: juan
+  level: 1
+hash: sha256:ace32c84e79c6cb03d4a9b5d60b4d7dc4ae895fe261a63f143f1835c6ed7fd64

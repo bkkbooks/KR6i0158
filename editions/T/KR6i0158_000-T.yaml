@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0158/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說菩薩逝經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0528.xml
+    old_id: T14n0528
+hash: sha256:084117d2c175f6f18836cc5dabb50358a89bdabff13924d69df0c4718f1feb95
