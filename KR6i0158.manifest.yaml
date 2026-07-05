@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0158_000.yaml, hash: 'sha256:084117d2c175f6f18836cc5dabb50358a89bdabff13924d69df0c4718f1feb95'}
-  - {seq: 1, filename: KR6i0158_001.yaml, hash: 'sha256:4916153573e3ebbd69e3cb2f3d3bb6fce17848a0912c276933ce95373342a790'}
+  - {seq: 1, filename: KR6i0158_001.yaml, hash: 'sha256:fa5eefcf638566b6b2c83314904cd948764314d6d67daa78d13120fb6155b841'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0158_001.markers.yaml, hash: 'sha256:c190d73197c0ba301e67488eeb0184027839b065e5f6dfab4026d38e08c55341'}
+  - {seq: 0, role: markers, filename: assets/KR6i0158_000.markers.yaml, hash: 'sha256:545fd3c2ab6ff57d167341863d63a37de2f1857979f8be81cd4cd039c232489a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0158_001.markers.yaml, hash: 'sha256:9d601b9a0cd9bc004f9b8b3902cb1831592390971476ae9b2ba16300e6727233'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說菩薩逝經
   type: juan
   level: 1
-hash: sha256:cb05d2e326d90250ba4d474afe94320330dd5c70a6bb8cc23da2870668610011
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cd94fb7341551a1e335e6729ebb0d408a00a56d1ee786f92132a957bdd9bcf04
